@@ -1,0 +1,37 @@
+<header class="fixed w-full z-50 bg-surface-light/90 backdrop-blur-md shadow-sm transition-all duration-300">
+  <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+    <div class="flex items-center gap-2">
+      <!-- Logo Placeholder - UserFunction -->
+      <a href="#" class="text-2xl font-display font-bold text-primary-dark tracking-tight">
+        UF<span class="text-primary-light">KPI</span>
+      </a>
+    </div>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="#features" class="text-text-main hover:text-primary transition-colors font-medium">Recursos</a>
+      <a href="#integration" class="text-text-main hover:text-primary transition-colors font-medium">Integração</a>
+      <a href="#about" class="text-text-main hover:text-primary transition-colors font-medium">Sobre a UserFunction</a>
+      <a href="#contact" class="px-6 py-2.5 bg-primary hover:bg-primary-dark text-white rounded-full font-semibold transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+        Fale Conosco
+      </a>
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button (click)="toggleMenu()" class="md:hidden text-text-main focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Nav -->
+  <div *ngIf="isMenuOpen" class="md:hidden bg-surface-light border-t border-gray-100 animate-fade-in-down absolute w-full left-0">
+    <div class="container mx-auto px-6 py-4 flex flex-col gap-4">
+      <a href="#features" (click)="toggleMenu()" class="text-text-main hover:text-primary font-medium">Recursos</a>
+      <a href="#integration" (click)="toggleMenu()" class="text-text-main hover:text-primary font-medium">Integração</a>
+      <a href="#about" (click)="toggleMenu()" class="text-text-main hover:text-primary font-medium">Sobre a UserFunction</a>
+      <a href="#contact" (click)="toggleMenu()" class="text-primary font-semibold">Fale Conosco</a>
+    </div>
+  </div>
+</header>
